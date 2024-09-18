@@ -1,4 +1,4 @@
-## Dead Center Rebirth
+**Dead Center Rebirth**
 1. dcr_m1_hotel
 1. dcr_m2_streets
 1. dcr_m3_mall
@@ -8,7 +8,7 @@
 **Distant Point**
 Change from **500** to **400**
 
-## Tank Ban Range
+**Tank Ban Range**
 0%~21%, 37%~100%
 ![image](https://github.com/user-attachments/assets/a3991ec7-78cd-422b-a63c-64abaf152665)
 * The First ban range starts from the start of map, ends after saferoom stairwell.
