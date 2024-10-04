@@ -1,4 +1,4 @@
-### [Home](https://github.com/onric9/l4d2-map-changes.wiki.git)
+### [Home](https://github.com/onric9/l4d2-map-changes/wiki)
 
 ***
 
