@@ -7,7 +7,13 @@
 ***
 ### **Distant Point**
 
+700.
+
 ### **Tank Ban Range**
+
+52%~68%
+
+_The route has two paths: one is the left side route of progress, and the right side route leads to flames_
 
 ***
 
