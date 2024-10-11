@@ -22,7 +22,7 @@ None.
 ### **Map Items**
 
 * Removed melee spawns in saferoom.
-* Added a melee spawn on table under side-by-side vents near starting saferoom.
+* Added a melee spawn on table under side-by-side tents near starting saferoom.
 * Moved a pill spawn beside the ladder for descending to the table a few steps forward.
 * Added a weapon spawn on a truck under the bridge's underpass.
 * Moved the medical cabinet closer to door in the room near the one-way-drop.
@@ -47,7 +47,7 @@ None.
 * Blocked survivors from jumping over the bushes by climbing a tree as a shortcut to bridge early in the map.
 * Blocked survivors from climbing on a tree by jumping on a truck near the warehouse early in the map.
 * Blocked survivors from jumping over fences by standing trash bins as a shortcut to ending saferoom near gas station.
-* Blocked survivors from climbing onto vents near ending saferoom.
+* Blocked survivors from climbing onto tents near ending saferoom.
 
 ### **Out of Bounds**
 
@@ -83,7 +83,9 @@ None.
 * Added an infected ladder to climb on the bushes by the warehouse early in the map.
 * Added an infected ladder to get above of walkway.
 ![image](https://github.com/user-attachments/assets/4d881c10-08fb-4bd4-af4e-100fd7f6ac27)
-* Added infected ladders to above of vents near ending saferoom.
+* Added infected ladders to above of tents near ending saferoom.
 
 ### **Spit Block**
 * Spit does not deal damage at the location of the descending ladder.
+![dcrm2 spit block range](https://github.com/user-attachments/assets/731bb520-19e1-4a68-8860-6d7f33d4ee78)
+> Block range
