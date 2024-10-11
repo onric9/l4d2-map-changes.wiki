@@ -78,5 +78,5 @@
 ### **Map route**
 * Blocked the allay route to force survivors to go through outside section.
 ![dcrm1 route](https://github.com/user-attachments/assets/dd71c1cf-0174-47d3-adb2-45d0412acac8)
-* Added railings at the edges at the first outside section.
+* Added railings at the edges of the first outside section.
 ![dcrm1 rails](https://github.com/user-attachments/assets/7d1c8be5-e101-420a-af27-831d1fcf58a4)
